@@ -4,6 +4,8 @@ import pandas as pd
 import plotly.express as px
 from etl_seguranca import executar_pipeline
 
+BASE_DIR = Path(__file__).resolve().parent
+
 st.set_page_config(
     page_title="Monitor de Privacidade e Riscos LGPD",
     page_icon="🛡️",
