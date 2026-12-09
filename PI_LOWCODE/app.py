@@ -15,6 +15,7 @@ st.set_page_config(
 def carregar_dados() -> pd.DataFrame:
     caminho_csv = BASE_DIR / "dados_auditoria_lgpd.csv"
     return executar_pipeline(str(caminho_csv))
+df = carregar_dados()
 
 # --- SIDEBAR: FILTROS ---
 st.sidebar.header("Filtros de Auditoria")
