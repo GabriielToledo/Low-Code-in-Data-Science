@@ -1,3 +1,4 @@
+from pathlib import Path
 import streamlit as st
 import pandas as pd
 import plotly.express as px
@@ -12,9 +13,8 @@ st.set_page_config(
 
 @st.cache_data
 def carregar_dados() -> pd.DataFrame:
-    return executar_pipeline("dados_auditoria_lgpd.csv")
-
-df = carregar_dados()
+    caminho_csv = BASE_DIR / "dados_auditoria_lgpd.csv"
+    return executar_pipeline(str(caminho_csv))
 
 # --- SIDEBAR: FILTROS ---
 st.sidebar.header("Filtros de Auditoria")
